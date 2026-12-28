@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Keep downloaded fics and converted books out of the repository.
+*.html
+*.htm
+!index.html
+*.epub
