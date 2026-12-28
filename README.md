@@ -6,7 +6,7 @@ There are two versions, which produce the same EPUB contents.
 
 ## In the browser
 
-Open `index.html`, or the hosted page if there is one. Conversion happens on your device and nothing is uploaded. It needs a browser from 2024 or later.
+Open `index.html`, or the hosted page if there is one (there is, here: https://mooserita.github.io/ao3html2epub/). Conversion happens on your device and nothing is uploaded. It needs a browser from 2024 or later.
 
 ## On the command line
 
